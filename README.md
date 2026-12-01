@@ -42,7 +42,7 @@ support a figure, the server returns the verdict without a number instead of a w
 | `add_to_watchlist` | Adds a stock to the watchlist. |
 | `remove_from_watchlist` | Removes a stock from the watchlist. |
 | `set_watchlist_alerts` | Switches the e-mail alerts of the account's watchlist on or off (Pro): an e-mail when a stock changes from On track to Review. |
-| `suggest_watchlist_stocks` | Suggests up to eight stocks that fit the saved watchlist: priced below fair value, high quality score, not held yet, stocks with all three buy rules first, ranked with their correlation to the stocks already on it; can also suggest a replacement of similar size for one stock. Changes nothing (Pro, not offered in ChatGPT yet). |
+| `suggest_watchlist_stocks` | Suggests up to eight stocks that fit the saved watchlist: priced below fair value, high quality score, not held yet, stocks with all three buy rules first, ranked with their correlation to the stocks already on it; can also suggest a replacement of similar size for one stock. Changes nothing (Pro). |
 
 The three tools that change the watchlist or alerts ask for separate consent during sign-in.
 
