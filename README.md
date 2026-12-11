@@ -76,6 +76,13 @@ Cursor (`.cursor/mcp.json`):
 {"mcpServers":{"fair-value-calculator":{"url":"https://www.fairvalue-calculator.com/mcp"}}}
 ```
 
+Kiro (`.kiro/settings/mcp.json`, or one click:
+[Add to Kiro](https://kiro.dev/launch/mcp/add?name=fair-value-calculator&config=%7B%22url%22%3A%22https%3A%2F%2Fwww.fairvalue-calculator.com%2Fmcp%22%7D)):
+
+```json
+{"mcpServers":{"fair-value-calculator":{"url":"https://www.fairvalue-calculator.com/mcp"}}}
+```
+
 VS Code: run "MCP: Add Server", choose HTTP and paste the endpoint.
 
 This repository is also a Cursor plugin (`plugins/fair-value-calculator`), which registers the same endpoint.
@@ -105,6 +112,7 @@ Monthly market valuation datasets (CC BY 4.0):
 ## Support
 
 Questions and problem reports: office@fairvalue-calculator.com, or open an issue here.
+Privacy policy: <https://www.fairvalue-calculator.com/legal.php?doc=datenschutz&lang=en>.
 
 ## License
 
