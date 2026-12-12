@@ -83,6 +83,12 @@ Kiro (`.kiro/settings/mcp.json`, or one click:
 {"mcpServers":{"fair-value-calculator":{"url":"https://www.fairvalue-calculator.com/mcp"}}}
 ```
 
+Cline (`cline_mcp_settings.json`):
+
+```json
+{"mcpServers":{"fair-value-calculator":{"url":"https://www.fairvalue-calculator.com/mcp","type":"streamableHttp"}}}
+```
+
 VS Code: run "MCP: Add Server", choose HTTP and paste the endpoint.
 
 This repository is also a Cursor plugin (`plugins/fair-value-calculator`), which registers the same endpoint.
