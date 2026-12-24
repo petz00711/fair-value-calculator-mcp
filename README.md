@@ -24,7 +24,7 @@ Fair value per share, valuation status and a quality score for 40,000+ listed st
 The fair value is blended from several valuation models on reported fundamentals and is
 recalculated daily. Method and limits: <https://www.fairvalue-calculator.com/methodology>.
 
-The numbers are model estimates, not prices and not investment advice. Where the data does not
+The fair values come from valuation models; they are not prices and not investment advice. Where the data does not
 support a figure, the server returns the verdict without a number instead of a weak estimate.
 
 ## Tools
@@ -33,16 +33,16 @@ support a figure, the server returns the verdict without a number instead of a w
 |---|---|
 | `resolve_stock` | Turns a name, ticker or ISIN into the matching listing, up to five matches. |
 | `get_stock_preview` | Verdict, distance to fair value in bands and quality score for one stock, without the exact number. |
-| `get_stock_verdict` | Fair value per share with currency, distance to the price, verdict, quality score, data level, uptrend (price one month ago above twelve months ago) and the three buy rules of the strategy (fair value upside of at least 30%, quality score of at least 50, uptrend), with a link to the full analysis. |
+| `get_stock_verdict` | Fair value per share with currency, distance to the price, verdict, quality score, data level, uptrend (price one month ago above twelve months ago) and our three buy rules (price at least 10% below fair value, quality score of at least 50, uptrend), with a link to the full analysis. |
 | `compare_stocks` | Several stocks side by side with the same values. |
-| `check_portfolio` | Checks a whole portfolio in one call: each holding (ISIN, ticker or name, optionally its weight, value or number of shares) with verdict, distance band, quality score and buy rules, plus a summary: share of the portfolio below, near and above fair value, median distance band, average quality, largest positions and sectors, overvalued and low-quality holdings. Free: 10 different holdings a day as snapshots; Pro: up to 50 per call with fair values. |
+| `check_portfolio` | Checks a whole portfolio in one call: each holding (ISIN, ticker or name, optionally its weight, value or number of shares) with verdict, distance band, quality score and the three buy rules, plus a summary: share of the portfolio below, near and above fair value, median distance band, average quality, largest positions and sectors, overvalued and low-quality holdings. Free: 10 different holdings a day as snapshots; Pro: up to 50 per call with fair values. |
 | `get_market_valuation` | How far the stock market as a whole trades above or below its aggregate fair value, with a verdict in words, plus size classes, sectors from the most expensive to the cheapest and continents, each in percent with the number of stocks behind it: the daily figures of the market valuation page, cap-weighted from the fair values. Also how the stock markets did over the last five trading days, what moved them, with the source of each reason, and which industries led and lagged. Pro adds single countries and the industries within a sector. |
-| `screen_stocks` | Stocks matching criteria: minimum distance to fair value, minimum quality, sector, region, uptrend only, or exactly the stocks that meet all three buy rules of the strategy. |
-| `get_watchlist` | Reads the watchlist of the signed-in account, each stock with its verdict, uptrend and the three buy rules; for Pro also On track or Review (price at the optimistic fair value, Quality Score below 50, or held for five years). |
+| `screen_stocks` | Stocks matching criteria: minimum distance to fair value, minimum quality, sector, region, uptrend only, or exactly the stocks that meet all three buy rules. |
+| `get_watchlist` | Reads the watchlist of the signed-in account, each stock with its verdict, uptrend and the three buy rules; for Pro also the status as on the website: On track until the optimistic fair value, the price from which the sell rule applies, or Sell rule met (the price has reached the optimistic fair value, the quality score is below 50, or the stock has been on the watchlist for five years). |
 | `add_to_watchlist` | Adds a stock to the watchlist. |
 | `remove_from_watchlist` | Removes a stock from the watchlist. |
-| `set_watchlist_alerts` | Switches the e-mail alerts of the account's watchlist on or off (Pro): an e-mail when a stock changes from On track to Review. |
-| `suggest_watchlist_stocks` | Suggests up to eight stocks that fit the saved watchlist: priced below fair value, high quality score, not held yet, stocks with all three buy rules first, ranked with their correlation to the stocks already on it; can also suggest a replacement of similar size for one stock. Changes nothing (Pro). |
+| `set_watchlist_alerts` | Switches the e-mail alerts of the account's watchlist on or off (Pro): an e-mail when the sell rule is met for a stock on it. |
+| `suggest_watchlist_stocks` | Suggests up to eight stocks that fit the saved watchlist: priced below fair value, high quality score, not held yet, stocks that meet all three buy rules first, ranked with their correlation to the stocks already on it; can also list alternatives of a similar size to one stock. Changes nothing (Pro). |
 
 The three tools that change the watchlist or alerts ask for separate consent during sign-in.
 
