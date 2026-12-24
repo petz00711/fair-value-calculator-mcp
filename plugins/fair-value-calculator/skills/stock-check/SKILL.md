@@ -17,7 +17,7 @@ description: Check one listed stock with the Fair Value Calculator and report it
    - `main_risk` and `ai_conclusion` where given
    - the `deep_link` to the full analysis on fairvalue-calculator.com
 4. Name the special cases exactly as the result marks them:
-   - `fair_value_basis` is present: the value is an estimate drawn from revenue and assets compared with similar companies, because none of the valuation models carries for this company. Say that it is an estimate and less precise than a model-based fair value.
+   - `fair_value_basis` is present: the value is an estimate that draws, depending on the data, on revenue compared with similar companies, on the assets of the company or on both, because none of the valuation models carries for this company. Say that it is an estimate and less precise than a model-based fair value.
    - `fair_value_caution` is present: repeat the caution (capped or extreme value) in plain words.
    - `valuation_status` is `no_valuation`: no fair value is shown right now. Quote the note and give no number.
    - `requested_symbol` with `other_listing_same_company`: say which listing the answer is about.
