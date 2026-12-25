@@ -37,16 +37,16 @@ support a figure, the server returns the verdict without a number instead of a w
 | `compare_stocks` | Several stocks side by side with the same values. |
 | `check_portfolio` | Checks a whole portfolio in one call: each holding (ISIN, ticker or name, optionally its weight, value or number of shares) with verdict, distance band, quality score and the three buy rules, plus a summary: share of the portfolio below, near and above fair value, median distance band, average quality, largest positions and sectors, overvalued and low-quality holdings. Free: 10 different holdings a day as snapshots; Pro: up to 50 per call with fair values. |
 | `get_market_valuation` | How far the stock market as a whole trades above or below its aggregate fair value, with a verdict in words, plus size classes, sectors from the most expensive to the cheapest and continents, each in percent with the number of stocks behind it: the daily figures of the market valuation page, cap-weighted from the fair values. Also how the stock markets did over the last five trading days, what moved them, with the source of each reason, and which industries led and lagged. Pro adds single countries and the industries within a sector. |
-| `screen_stocks` | Stocks matching criteria: minimum distance to fair value, minimum quality, sector, region, uptrend only, or exactly the stocks that meet all three buy rules. |
+| `screen_stocks` | Stocks matching criteria: minimum distance to fair value, minimum quality, sector, region, uptrend only, or exactly the stocks that meet all three buy rules. With Pro also a screener strategy saved on the website (not in ChatGPT yet). |
 | `get_watchlist` | Reads the watchlist of the signed-in account, each stock with its verdict, uptrend and the three buy rules; for Pro also the status as on the website: On track until the optimistic fair value, the price from which the sell rule applies, or Sell rule met (the price has reached the optimistic fair value, the quality score is below 50, or the stock has been on the watchlist for five years). |
-| `add_to_watchlist` | Adds a stock to the watchlist. |
+| `add_to_watchlist` | Adds a stock to the watchlist. With Pro also to one of several named lists, created on request (not in ChatGPT yet). |
 | `remove_from_watchlist` | Removes a stock from the watchlist. |
-| `set_watchlist_alerts` | Switches the e-mail alerts of the account's watchlist on or off (Pro): an e-mail when the sell rule is met for a stock on it. |
+| `set_watchlist_alerts` | Switches the e-mail alerts of the account's watchlist on or off (Pro): an e-mail when the sell rule is met for a stock on it. Also per list, per event (at once, in the Monday letter, monthly or off) and per stock: muted, or with your own price and upside thresholds (not in ChatGPT yet). |
 | `suggest_watchlist_stocks` | Suggests up to eight stocks that fit the saved watchlist: priced below fair value, high quality score, not held yet, stocks that meet all three buy rules first, ranked with their correlation to the stocks already on it; can also list alternatives of a similar size to one stock. Changes nothing (Pro). |
 
 The three tools that change the watchlist or alerts ask for separate consent during sign-in.
 
-Free accounts get the verdict tools with monthly limits; exact fair values for all stocks,
+Free accounts get the verdict tools with daily limits, and each stock counts only once a day; exact fair values for all stocks,
 comparisons of up to five stocks, alerts and watchlist suggestions are part of Pro. Current limits and prices:
 <https://www.fairvalue-calculator.com/pro>.
 

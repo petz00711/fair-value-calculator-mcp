@@ -3,8 +3,17 @@
   "name": "com.fairvalue-calculator/fair-value",
   "title": "Fair Value Calculator",
   "description": "Fair value and quality for 40,000+ stocks: check one stock, screen, or check your whole portfolio.",
-  "version": "5.2.5",
+  "version": "5.2.6",
   "websiteUrl": "https://www.fairvalue-calculator.com/mcp",
+  "icons": [
+    {
+      "src": "https://www.fairvalue-calculator.com/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/petz00711/fair-value-calculator-mcp",
     "source": "github"
