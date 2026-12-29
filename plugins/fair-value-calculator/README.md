@@ -28,3 +28,15 @@ Claude Code, from the buildwithclaude marketplace (Claude Code 2.1.275 or later)
 ```
 
 The fair values come from valuation models; they are not prices and not investment advice.
+
+## Not personal investment advice, and what we disclose
+
+- Fair values, quality scores, the buy rules, the sell rule and every status ("On track until", "Sell rule met") are general
+  information, calculated by the same fixed rules for every stock. They don't take your goals or finances into account and are
+  not personal investment advice, and not a recommendation to buy, sell or hold a stock.
+- No company pays for its valuation, and no result is a paid promotion of a stock.
+- The owner of Fair Value Calculator holds stocks, which may include stocks valued here; they are valued by the same rules as
+  every other stock.
+- Fair Value Calculator sells a Pro plan; some functions and higher daily limits need it.
+
+Legal notice: <https://www.fairvalue-calculator.com/legal.php?doc=impressum&lang=en>

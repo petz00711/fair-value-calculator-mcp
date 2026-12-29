@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "fair-value-calculator",
   "displayName": "Fair Value Calculator",
-  "version": "1.0.3",
-  "description": "Look up fair value, quality score, uptrend and our three buy rules for 40,000+ stocks, compare and screen them, check your whole portfolio, and manage a watchlist.",
+  "version": "1.0.4",
+  "description": "Look up fair value, quality score, uptrend and our three buy rules for 40,000+ stocks, compare and screen them, check your whole portfolio, and manage a watchlist. General information, not personal investment advice.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "What is Apple worth according to Fair Value Calculator?",
