@@ -1,6 +1,6 @@
 {
   "name": "fair-value-calculator",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Look up fair value, quality score, uptrend and our three buy rules for 40,000+ stocks, compare and screen them, check your whole portfolio, and manage a watchlist. General information, not personal investment advice.",
   "author": {
     "name": "Fair Value Calculator",

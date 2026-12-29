@@ -12,7 +12,8 @@
     {
       "name": "fair-value-calculator",
       "source": "./plugins/fair-value-calculator",
-      "description": "Look up fair value, valuation status and quality score for 40,000+ stocks, compare and screen them, and manage a watchlist."
+      "description": "Look up fair value, valuation status and quality score for 40,000+ stocks, compare and screen them, and manage a watchlist.",
+      "logo": "https://raw.githubusercontent.com/petz00711/fair-value-calculator-mcp/main/assets/logo-400.png"
     }
   ]
 }

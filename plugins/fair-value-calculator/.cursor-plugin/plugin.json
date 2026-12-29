@@ -1,7 +1,7 @@
 {
   "name": "fair-value-calculator",
   "displayName": "Fair Value Calculator",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Look up fair value, quality score, uptrend and our three buy rules for 40,000+ stocks, compare and screen them, check your whole portfolio, and manage a watchlist. General information, not personal investment advice.",
   "author": {
     "name": "Fair Value Calculator",
@@ -10,7 +10,6 @@
   "homepage": "https://www.fairvalue-calculator.com/mcp",
   "repository": "https://github.com/petz00711/fair-value-calculator-mcp",
   "license": "CC-BY-4.0",
-  "logo": "assets/logo.png",
   "keywords": ["finance", "stocks", "valuation", "fair-value", "screener", "portfolio", "watchlist", "mcp"],
   "category": "integrations",
   "tags": ["finance", "stocks", "valuation", "mcp"]
