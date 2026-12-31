@@ -58,8 +58,11 @@ Legal notice: <https://www.fairvalue-calculator.com/legal.php?doc=impressum&lang
 
 The three tools that change the watchlist or alerts ask for separate consent during sign-in.
 
-Free accounts get the verdict tools with daily limits, and each stock counts only once a day; exact fair values for all stocks,
-comparisons of up to five stocks, alerts and watchlist suggestions are part of Pro. Current limits and prices:
+Free accounts get 3 full valuations with the exact fair value a day (each stock counts once), 30 short valuations a day,
+portfolio checks of up to 10 holdings, comparisons of 2 stocks, the top 3 matches per screen and a watchlist of up to 10 stocks.
+Pro raises this to up to 50 full and 300 short valuations a day, 50 holdings per portfolio check with the fair value of every
+holding, comparisons of up to 5 stocks, 20 matches per screen and a watchlist of up to 500 stocks, and adds email alerts and
+watchlist suggestions. The daily count starts again at 00:00 UTC. Current limits and prices:
 <https://www.fairvalue-calculator.com/pro>.
 
 ## Connect
@@ -116,6 +119,7 @@ Step-by-step guides for Claude, ChatGPT, Perplexity, Mistral Vibe (Le Chat), Cla
 
 ## Example questions
 
+- "Check my portfolio with Fair Value Calculator. Ask me for my holdings first."
 - "What is Apple worth according to Fair Value Calculator?"
 - "Which European technology stocks are undervalued right now?"
 - "Compare Microsoft, Alphabet and Meta."
